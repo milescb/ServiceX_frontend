@@ -90,7 +90,9 @@ logger = logging.getLogger(__name__)
 
 class _LogHighlighter(ReprHighlighter):
     """
-    Rich's usual highlighting for log messages, except for transform IDs (UUIDs, usually shown in highlighter yellow and hard to read on light background)
+    Rich's usual highlighting for log messages, except for transform IDs
+    (UUIDs, usually shown in highlighter yellow and hard to read on light
+    background)
     """
 
     def highlight(self, text) -> None:
